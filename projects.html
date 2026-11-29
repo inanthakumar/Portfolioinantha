@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | Nantha Kumar</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+<header>
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">NK</a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+    <!-- Projects Page -->
+    <section class="projects-page">
+
+        <!-- Header -->
+        <div class="projects-header">
+
+            <p class="projects-label">
+                MY PROJECTS
+            </p>
+
+            <h1>
+                Things I've built & explored
+            </h1>
+
+            <p>
+                A collection of academic projects, personal experiments
+                and technology concepts focused on solving practical
+                real-world problems.
+            </p>
+
+        </div>
+
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+            
+
+            <!-- Project 01 -->
+            <article class="project-card">
+
+                <div class="project-number">
+                    01
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        AI • COMPUTER VISION
+                    </span>
+
+                    <h2>
+                        Smart Campus Road Safety Monitoring System
+                    </h2>
+
+                    <p>
+                        An AI-powered monitoring system designed to improve
+                        road safety inside college campuses. The system
+                        detects motorcycles, checks helmet usage and
+                        identifies multiple riders using computer vision.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>YOLO</span>
+                        <span>OpenCV</span>
+                        <span>MySQL</span>
+                    </div>
+                    
+                </div>
+
+                <button class="project-view" onclick="openProject(1)">↗</button>
+
+            </article>
+
+
+            <!-- Project 02 -->
+            <article class="project-card">
+
+                <div class="project-number">
+                    02
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        AI • HEALTHCARE
+                    </span>
+
+                    <h2>
+                        AI Digital Health Twin & Disease Prediction
+                    </h2>
+
+                    <p>
+                        A concept-based healthcare application that uses
+                        patient information and machine learning techniques
+                        to analyse health-related data and provide
+                        predictive insights for possible health risks.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Machine Learning</span>
+                        <span>Data Analysis</span>
+                        <span>AI</span>
+                    </div>
+                    
+                </div>
+                
+                <button class="project-view" onclick="openProject(2)">↗</button>
+
+            </article>
+
+
+            <!-- Project 03 -->
+            <article class="project-card">
+
+                <div class="project-number">
+                    03
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        WEB DEVELOPMENT
+                    </span>
+
+                    <h2>
+                        Personal Developer Portfolio
+                    </h2>
+
+                    <p>
+                        A responsive multi-page portfolio website designed
+                        to showcase my skills, projects, education and
+                        professional journey with a modern developer-focused
+                        interface.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Responsive Design</span>
+                    </div>
+                    
+                </div>
+                <button class="project-view" onclick="openProject(3)">↗</button>
+            </article>
+
+
+            <!-- Project 04 -->
+            <article class="project-card">
+
+                <div class="project-number">
+                    04
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        DATA ANALYTICS
+                    </span>
+
+                    <h2>
+                        Sales & Business Analytics Dashboard
+                    </h2>
+
+                    <p>
+                        A data analytics project that transforms raw sales
+                        information into meaningful business insights.
+                        The dashboard focuses on revenue, sales trends,
+                        customer behaviour and product performance.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>Power BI</span>
+                        <span>Pandas</span>
+                    </div>
+                    
+                </div>
+                <button class="project-view" onclick="openProject(4)">↗</button>
+            </article>
+
+
+            <!-- Project 05 -->
+            <article class="project-card">
+
+                <div class="project-number">
+                    05
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        WEB • DATABASE
+                    </span>
+
+                    <h2>
+                        Smart Government Schemes Portal
+                    </h2>
+
+                    <p>
+                        A web application concept designed to help users
+                        discover government schemes based on their profile,
+                        eligibility and requirements. The platform organizes
+                        scheme information into a simple searchable interface.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>MySQL</span>
+                    </div>
+                    
+                </div>
+                <button class="project-view" onclick="openProject(5)">↗</button>
+            </article>
+
+
+        </div>
+
+    </section>
+ 
+    <!-- Project Details Modal -->
+
+<div class="project-modal" id="projectModal">
+
+    <div class="project-modal-box">
+
+        <button class="modal-close" onclick="closeProject()">×</button>
+
+        <span id="modalCategory"></span>
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDescription"></p>
+
+        <h3>Technologies</h3>
+
+        <div class="modal-tech" id="modalTech"></div>
+
+        <div class="modal-buttons">
+
+            <a id="liveProject"
+               href="#"
+               target="_blank"
+               class="modal-btn primary-modal">
+                Live Project ↗
+            </a>
+
+            <a id="githubProject"
+               href="#"
+               target="_blank"
+               class="modal-btn secondary-modal">
+                GitHub ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
